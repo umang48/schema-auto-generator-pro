@@ -1,0 +1,113 @@
+# Copyright (C) 2024 Schema Auto-Generator Pro
+# This file is distributed under the GPL v2 or later.
+msgid ""
+msgstr ""
+"Project-Id-Version: Schema Auto-Generator Pro 1.0.0\n"
+"Report-Msgid-Bugs-To: https://wordpress.org/support/plugin/schema-auto-generator-pro\n"
+"POT-Creation-Date: 2024-01-01 00:00:00+00:00\n"
+"MIME-Version: 1.0\n"
+"Content-Type: text/plain; charset=UTF-8\n"
+"Content-Transfer-Encoding: 8bit\n"
+"PO-Revision-Date: 2024-MO-DA HO:MI+ZONE\n"
+"Last-Translator: FULL NAME <EMAIL@ADDRESS>\n"
+"Language-Team: LANGUAGE <LL@li.org>\n"
+
+#: includes/Admin/MetaBox.php
+msgid "Schema Auto-Generator"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Disable auto-detection"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Schema Type:"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Auto-detect"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Article"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Event"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Course"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Job Posting"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "FAQ"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "HowTo"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Product"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Recipe"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Software"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Regenerate Schema"
+msgstr ""
+
+#: includes/Admin/MetaBox.php
+msgid "Detected:"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Auto-Detect Schemas"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Automatically detect and generate schemas"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Enable Caching"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Cache generated schemas for better performance"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Organization Name"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Organization Logo URL"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Used for Article and other schemas"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Enabled Schema Types"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Enable"
+msgstr ""
+
+#: includes/Admin/Settings.php
+msgid "Software Application"
+msgstr ""

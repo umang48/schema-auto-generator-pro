@@ -1,0 +1,78 @@
+/* Schema Auto-Generator Pro - Admin Styles */
+
+.sagp-meta-box {
+    padding: 10px 0;
+}
+
+.sagp-meta-box p {
+    margin: 10px 0;
+}
+
+.sagp-meta-box label {
+    display: block;
+    margin-bottom: 5px;
+    font-weight: 600;
+}
+
+.sagp-meta-box select {
+    width: 100%;
+}
+
+.sagp-detected-type {
+    padding: 10px;
+    background: #f0f0f1;
+    border-left: 3px solid #2271b1;
+    margin-top: 15px;
+}
+
+.sagp-detected-type strong {
+    display: block;
+    margin-bottom: 5px;
+}
+
+.sagp-detected-type span {
+    color: #2271b1;
+    font-weight: 600;
+}
+
+#sagp-regenerate-schema {
+    width: 100%;
+}
+
+.sagp-settings-section {
+    margin-top: 30px;
+}
+
+.sagp-schema-preview {
+    background: #f9f9f9;
+    border: 1px solid #ddd;
+    padding: 15px;
+    margin-top: 15px;
+    max-height: 400px;
+    overflow-y: auto;
+}
+
+.sagp-schema-preview pre {
+    margin: 0;
+    white-space: pre-wrap;
+    word-wrap: break-word;
+}
+
+.sagp-notice {
+    margin: 15px 0;
+    padding: 10px 15px;
+    border-left: 4px solid #00a32a;
+    background: #f0f6fc;
+}
+
+.sagp-notice.error {
+    border-left-color: #d63638;
+    background: #fcf0f1;
+}
+
+.sagp-help-text {
+    color: #646970;
+    font-size: 13px;
+    font-style: italic;
+    margin-top: 5px;
+}
